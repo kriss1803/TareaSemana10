@@ -15,7 +15,7 @@ obtener los siguientes listados:
 * Aplicar operaciones de teoría de conjuntos para obtener los listados solicitados.
 
 ## Para la entrega:
-* La solución debe fue desarrollada en lenguaje C#.
+* La solución fue desarrollada en lenguaje C#.
 * Se utilizó conceptos de teoría de conjuntos para resolver el ejercicio.
 
 ## Ejecución del programa
